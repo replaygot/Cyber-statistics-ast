@@ -941,20 +941,53 @@
    }
   },
   {
-   "UUID": "AFB23B00-5600-3B0F-B2AF-00560F3BB2AF",
+   "UUID": "4EA63F00-5600-3F0F-A64E-00560F3FA64E",
    "text": "54",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 0.125,
+   "x": 7.75,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "uuid": "4EA63F00-5600-3F0F-A64E-00560F3FA64E",
+   "client": {
+    "id": 59,
+    "name": "54",
+    "number": "54"
+   }
+  },
+  {
+   "UUID": "52A63F00-5600-3F0F-A652-00560F3FA652",
+   "text": "55",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 0.25,
+   "x": 6.625,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 60,
+    "name": "55",
+    "number": "55"
+   }
+  },
+  {
+   "UUID": "AFB23B00-5600-3B0F-B2AF-00560F3BB2AF",
+   "text": "57",
    "color": "#914f03",
    "display": "tablet",
    "scheme_type": "seat",
-   "y": 1.5,
+   "y": 1.625,
    "x": 0.25,
    "width": 1,
    "height": 1,
    "border_radius": 8,
    "client": {
     "id": 57,
-    "name": "54",
-    "number": null
+    "name": "57",
+    "number": "57"
    }
   },
   {
@@ -2939,20 +2972,53 @@
    }
   },
   {
-   "UUID": "AFB23B00-5600-3B0F-B2AF-00560F3BB2AF",
+   "UUID": "4EA63F00-5600-3F0F-A64E-00560F3FA64E",
    "text": "54",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 0.125,
+   "x": 7.75,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "uuid": "4EA63F00-5600-3F0F-A64E-00560F3FA64E",
+   "client": {
+    "id": 59,
+    "name": "54",
+    "number": "54"
+   }
+  },
+  {
+   "UUID": "52A63F00-5600-3F0F-A652-00560F3FA652",
+   "text": "55",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 0.25,
+   "x": 6.625,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 60,
+    "name": "55",
+    "number": "55"
+   }
+  },
+  {
+   "UUID": "AFB23B00-5600-3B0F-B2AF-00560F3BB2AF",
+   "text": "57",
    "color": "#914f03",
    "display": "mobile",
    "scheme_type": "seat",
-   "y": 1.5,
+   "y": 1.625,
    "x": 0.25,
    "width": 1,
    "height": 1,
    "border_radius": 8,
    "client": {
     "id": 57,
-    "name": "54",
-    "number": null
+    "name": "57",
+    "number": "57"
    }
   },
   {

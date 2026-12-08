@@ -36,7 +36,6 @@
   },
   {
    "UUID": "81F03D00-5600-3D0F-F081-00560F3DF081",
-   "text": "27",
    "color": "#60c0c7",
    "display": "tablet",
    "scheme_type": "seat",
@@ -45,6 +44,7 @@
    "width": 1,
    "height": 1,
    "border_radius": 8,
+   "uuid": "81F03D00-5600-3D0F-F081-00560F3DF081",
    "client": {
     "id": 27,
     "name": "27",
@@ -423,6 +423,23 @@
    "client": {
     "id": 49,
     "name": "59",
+    "number": null
+   }
+  },
+  {
+   "UUID": "23D2B200-5600-B20F-D223-00560FB2D223",
+   "text": "63",
+   "color": "#c8c688",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 14.5,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 50,
+    "name": "63",
     "number": null
    }
   },
@@ -2183,15 +2200,6 @@
    "scheme_type": "block",
    "y": 3.75,
    "x": 14.875,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "tablet",
-   "scheme_type": "block",
-   "y": 14.5,
-   "x": 18.25,
    "width": 1,
    "height": 1,
    "border_radius": 8
@@ -2412,7 +2420,6 @@
   },
   {
    "UUID": "81F03D00-5600-3D0F-F081-00560F3DF081",
-   "text": "27",
    "color": "#60c0c7",
    "display": "mobile",
    "scheme_type": "seat",
@@ -2421,6 +2428,7 @@
    "width": 1,
    "height": 1,
    "border_radius": 8,
+   "uuid": "81F03D00-5600-3D0F-F081-00560F3DF081",
    "client": {
     "id": 27,
     "name": "27",
@@ -2799,6 +2807,23 @@
    "client": {
     "id": 49,
     "name": "59",
+    "number": null
+   }
+  },
+  {
+   "UUID": "23D2B200-5600-B20F-D223-00560FB2D223",
+   "text": "63",
+   "color": "#c8c688",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 14.5,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 50,
+    "name": "63",
     "number": null
    }
   },
@@ -4559,15 +4584,6 @@
    "scheme_type": "block",
    "y": 3.75,
    "x": 14.875,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "mobile",
-   "scheme_type": "block",
-   "y": 14.5,
-   "x": 18.25,
    "width": 1,
    "height": 1,
    "border_radius": 8
