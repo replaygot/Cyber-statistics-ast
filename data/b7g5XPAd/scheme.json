@@ -36,6 +36,7 @@
   },
   {
    "UUID": "81F03D00-5600-3D0F-F081-00560F3DF081",
+   "text": "27",
    "color": "#60c0c7",
    "display": "tablet",
    "scheme_type": "seat",
@@ -441,6 +442,59 @@
     "id": 50,
     "name": "63",
     "number": null
+   }
+  },
+  {
+   "UUID": "DD006B9C-8F2A-0000-0000-000000000000",
+   "text": "60",
+   "color": "#c8c688",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 18,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "uuid": "DD006B9C-8F2A-0000-0000-000000000000",
+   "client": {
+    "id": 56,
+    "name": "60",
+    "number": "60"
+   }
+  },
+  {
+   "UUID": "DC006B9C-18EF-0000-0000-000000000000",
+   "text": "61",
+   "color": "#c8c688",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 17.125,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 57,
+    "name": "61",
+    "number": "61"
+   }
+  },
+  {
+   "UUID": "DD006B9C-E529-0000-0000-000000000000",
+   "text": "62",
+   "color": "#c8c688",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 16.25,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "uuid": "DD006B9C-E529-0000-0000-000000000000",
+   "client": {
+    "id": 58,
+    "name": "62",
+    "number": "62"
    }
   },
   {
@@ -2200,33 +2254,6 @@
    "scheme_type": "block",
    "y": 3.75,
    "x": 14.875,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "tablet",
-   "scheme_type": "block",
-   "y": 16.25,
-   "x": 18.25,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "tablet",
-   "scheme_type": "block",
-   "y": 17.125,
-   "x": 18.25,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "tablet",
-   "scheme_type": "block",
-   "y": 18,
-   "x": 18.25,
    "width": 1,
    "height": 1,
    "border_radius": 8
@@ -2420,6 +2447,7 @@
   },
   {
    "UUID": "81F03D00-5600-3D0F-F081-00560F3DF081",
+   "text": "27",
    "color": "#60c0c7",
    "display": "mobile",
    "scheme_type": "seat",
@@ -2825,6 +2853,59 @@
     "id": 50,
     "name": "63",
     "number": null
+   }
+  },
+  {
+   "UUID": "DD006B9C-8F2A-0000-0000-000000000000",
+   "text": "60",
+   "color": "#c8c688",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 18,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "uuid": "DD006B9C-8F2A-0000-0000-000000000000",
+   "client": {
+    "id": 56,
+    "name": "60",
+    "number": "60"
+   }
+  },
+  {
+   "UUID": "DC006B9C-18EF-0000-0000-000000000000",
+   "text": "61",
+   "color": "#c8c688",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 17.125,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 57,
+    "name": "61",
+    "number": "61"
+   }
+  },
+  {
+   "UUID": "DD006B9C-E529-0000-0000-000000000000",
+   "text": "62",
+   "color": "#c8c688",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 16.25,
+   "x": 18.25,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "uuid": "DD006B9C-E529-0000-0000-000000000000",
+   "client": {
+    "id": 58,
+    "name": "62",
+    "number": "62"
    }
   },
   {
@@ -4584,33 +4665,6 @@
    "scheme_type": "block",
    "y": 3.75,
    "x": 14.875,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "mobile",
-   "scheme_type": "block",
-   "y": 16.25,
-   "x": 18.25,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "mobile",
-   "scheme_type": "block",
-   "y": 17.125,
-   "x": 18.25,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "mobile",
-   "scheme_type": "block",
-   "y": 18,
-   "x": 18.25,
    "width": 1,
    "height": 1,
    "border_radius": 8

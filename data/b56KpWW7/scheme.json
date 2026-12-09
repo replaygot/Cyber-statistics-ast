@@ -943,10 +943,11 @@
   {
    "UUID": "4EA63F00-5600-3F0F-A64E-00560F3FA64E",
    "text": "54",
+   "color": "#e704d6",
    "display": "tablet",
    "scheme_type": "seat",
-   "y": 0.125,
-   "x": 7.75,
+   "y": 1.625,
+   "x": 0.25,
    "width": 1,
    "height": 1,
    "border_radius": 8,
@@ -960,10 +961,11 @@
   {
    "UUID": "52A63F00-5600-3F0F-A652-00560F3FA652",
    "text": "55",
+   "color": "#e704d6",
    "display": "tablet",
    "scheme_type": "seat",
-   "y": 0.25,
-   "x": 6.625,
+   "y": 0.375,
+   "x": 0.25,
    "width": 1,
    "height": 1,
    "border_radius": 8,
@@ -979,8 +981,8 @@
    "color": "#914f03",
    "display": "tablet",
    "scheme_type": "seat",
-   "y": 1.625,
-   "x": 0.25,
+   "y": 0.25,
+   "x": 3.875,
    "width": 1,
    "height": 1,
    "border_radius": 8,
@@ -1004,6 +1006,23 @@
    "client": {
     "id": 58,
     "name": "60",
+    "number": null
+   }
+  },
+  {
+   "UUID": "AEA53F00-5600-3F0F-A5AE-00560F3FA5AE",
+   "text": "56",
+   "color": "#914f03",
+   "display": "tablet",
+   "scheme_type": "seat",
+   "y": 0.25,
+   "x": 2.375,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 61,
+    "name": "56",
     "number": null
    }
   },
@@ -1120,24 +1139,6 @@
    "text": "СТОЙКА\nАДМИНИСТРАТОРА",
    "y": 14.25,
    "x": 13
-  },
-  {
-   "display": "tablet",
-   "scheme_type": "block",
-   "y": 0.25,
-   "x": 2.375,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "tablet",
-   "scheme_type": "block",
-   "y": 0.25,
-   "x": 3.875,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
   },
   {
    "display": "tablet",
@@ -1491,7 +1492,7 @@
   {
    "display": "tablet",
    "scheme_type": "text",
-   "text": "SOLO\nAMD Ryzen 7 9850X3D\nRTX 5080 Ultra\nASUS OLED 26,5” 720Hz\nМышь Logitech G Pro X2 SUPERSTRIKE\nНаушники HyperX Cloud III S Wireless\nLogitech G Pro X3 Lightspeed \nКлавиатура Wooting  80HE\nКресло Secretlab TITAN Evo PGL Edition",
+   "text": "SOLO\nAMD Ryzen 7 9850X3D\nRTX 5080 Ultra\nASUS OLED 26,5” 720Hz\nМышь Logitech G Pro X3 SUPERSTRIKE\nНаушники HyperX Cloud III S Wireless\nLogitech G Pro X3 Lightspeed \nКлавиатура Wooting  80HE\nКресло Secretlab TITAN Evo PGL Edition",
    "y": 24.875,
    "x": 0.875,
    "font_size": 15
@@ -1850,15 +1851,6 @@
   },
   {
    "display": "tablet",
-   "scheme_type": "block",
-   "y": 0.5,
-   "x": 0.25,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "tablet",
    "scheme_type": "text",
    "text": "MAIN",
    "y": 15.75,
@@ -1934,24 +1926,24 @@
    "display": "tablet",
    "scheme_type": "text",
    "text": "DUO-1",
-   "y": 4,
-   "x": 2.625,
+   "y": 4.5,
+   "x": 2.5,
    "font_size": 15
   },
   {
    "display": "tablet",
    "scheme_type": "text",
    "text": "SOLO 1",
-   "y": 2.125,
-   "x": 1.25,
+   "y": 1.5,
+   "x": 2.25,
    "font_size": 15
   },
   {
    "display": "tablet",
    "scheme_type": "text",
-   "text": "SOLO",
+   "text": "SOLO 3",
    "y": 8.75,
-   "x": 8.25,
+   "x": 7.75,
    "font_size": 15
   },
   {
@@ -2030,6 +2022,22 @@
    "width": 0.25,
    "height": 3.625,
    "border_radius": 8
+  },
+  {
+   "display": "tablet",
+   "scheme_type": "text",
+   "text": "SOLO 2",
+   "y": 1.5,
+   "x": 3.625,
+   "font_size": 15
+  },
+  {
+   "display": "tablet",
+   "scheme_type": "text",
+   "text": "DUO 2",
+   "y": 2.125,
+   "x": 1.125,
+   "font_size": 15
   },
   {
    "UUID": "4D143B00-5600-3B0F-144D-00560F3B144D",
@@ -2974,10 +2982,11 @@
   {
    "UUID": "4EA63F00-5600-3F0F-A64E-00560F3FA64E",
    "text": "54",
+   "color": "#e704d6",
    "display": "mobile",
    "scheme_type": "seat",
-   "y": 0.125,
-   "x": 7.75,
+   "y": 1.625,
+   "x": 0.25,
    "width": 1,
    "height": 1,
    "border_radius": 8,
@@ -2991,10 +3000,11 @@
   {
    "UUID": "52A63F00-5600-3F0F-A652-00560F3FA652",
    "text": "55",
+   "color": "#e704d6",
    "display": "mobile",
    "scheme_type": "seat",
-   "y": 0.25,
-   "x": 6.625,
+   "y": 0.375,
+   "x": 0.25,
    "width": 1,
    "height": 1,
    "border_radius": 8,
@@ -3010,8 +3020,8 @@
    "color": "#914f03",
    "display": "mobile",
    "scheme_type": "seat",
-   "y": 1.625,
-   "x": 0.25,
+   "y": 0.25,
+   "x": 3.875,
    "width": 1,
    "height": 1,
    "border_radius": 8,
@@ -3035,6 +3045,23 @@
    "client": {
     "id": 58,
     "name": "60",
+    "number": null
+   }
+  },
+  {
+   "UUID": "AEA53F00-5600-3F0F-A5AE-00560F3FA5AE",
+   "text": "56",
+   "color": "#914f03",
+   "display": "mobile",
+   "scheme_type": "seat",
+   "y": 0.25,
+   "x": 2.375,
+   "width": 1,
+   "height": 1,
+   "border_radius": 8,
+   "client": {
+    "id": 61,
+    "name": "56",
     "number": null
    }
   },
@@ -3151,24 +3178,6 @@
    "text": "СТОЙКА\nАДМИНИСТРАТОРА",
    "y": 14.25,
    "x": 13
-  },
-  {
-   "display": "mobile",
-   "scheme_type": "block",
-   "y": 0.25,
-   "x": 2.375,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "mobile",
-   "scheme_type": "block",
-   "y": 0.25,
-   "x": 3.875,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
   },
   {
    "display": "mobile",
@@ -3522,7 +3531,7 @@
   {
    "display": "mobile",
    "scheme_type": "text",
-   "text": "SOLO\nAMD Ryzen 7 9850X3D\nRTX 5080 Ultra\nASUS OLED 26,5” 720Hz\nМышь Logitech G Pro X2 SUPERSTRIKE\nНаушники HyperX Cloud III S Wireless\nLogitech G Pro X3 Lightspeed \nКлавиатура Wooting  80HE\nКресло Secretlab TITAN Evo PGL Edition",
+   "text": "SOLO\nAMD Ryzen 7 9850X3D\nRTX 5080 Ultra\nASUS OLED 26,5” 720Hz\nМышь Logitech G Pro X3 SUPERSTRIKE\nНаушники HyperX Cloud III S Wireless\nLogitech G Pro X3 Lightspeed \nКлавиатура Wooting  80HE\nКресло Secretlab TITAN Evo PGL Edition",
    "y": 24.875,
    "x": 0.875,
    "font_size": 15
@@ -3881,15 +3890,6 @@
   },
   {
    "display": "mobile",
-   "scheme_type": "block",
-   "y": 0.5,
-   "x": 0.25,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8
-  },
-  {
-   "display": "mobile",
    "scheme_type": "text",
    "text": "MAIN",
    "y": 15.75,
@@ -3965,24 +3965,24 @@
    "display": "mobile",
    "scheme_type": "text",
    "text": "DUO-1",
-   "y": 4,
-   "x": 2.625,
+   "y": 4.5,
+   "x": 2.5,
    "font_size": 15
   },
   {
    "display": "mobile",
    "scheme_type": "text",
    "text": "SOLO 1",
-   "y": 2.125,
-   "x": 1.25,
+   "y": 1.5,
+   "x": 2.25,
    "font_size": 15
   },
   {
    "display": "mobile",
    "scheme_type": "text",
-   "text": "SOLO",
+   "text": "SOLO 3",
    "y": 8.75,
-   "x": 8.25,
+   "x": 7.75,
    "font_size": 15
   },
   {
@@ -4061,6 +4061,22 @@
    "width": 0.25,
    "height": 3.625,
    "border_radius": 8
+  },
+  {
+   "display": "mobile",
+   "scheme_type": "text",
+   "text": "SOLO 2",
+   "y": 1.5,
+   "x": 3.625,
+   "font_size": 15
+  },
+  {
+   "display": "mobile",
+   "scheme_type": "text",
+   "text": "DUO 2",
+   "y": 2.125,
+   "x": 1.125,
+   "font_size": 15
   }
  ]
 }
