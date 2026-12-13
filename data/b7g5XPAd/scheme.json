@@ -325,7 +325,7 @@
    }
   },
   {
-   "UUID": "EDEF3D00-5600-3D0F-EFED-00560F3DEFED",
+   "UUID": "F13C0C67-51AF-4A56-BE80-CF987C68A44E",
    "text": "44",
    "color": "#60c0c7",
    "display": "tablet",
@@ -335,10 +335,11 @@
    "width": 1,
    "height": 1,
    "border_radius": 8,
+   "uuid": "F13C0C67-51AF-4A56-BE80-CF987C68A44E",
    "client": {
     "id": 44,
     "name": "44",
-    "number": null
+    "number": "44"
    }
   },
   {
@@ -2736,7 +2737,7 @@
    }
   },
   {
-   "UUID": "EDEF3D00-5600-3D0F-EFED-00560F3DEFED",
+   "UUID": "F13C0C67-51AF-4A56-BE80-CF987C68A44E",
    "text": "44",
    "color": "#60c0c7",
    "display": "mobile",
@@ -2746,10 +2747,11 @@
    "width": 1,
    "height": 1,
    "border_radius": 8,
+   "uuid": "F13C0C67-51AF-4A56-BE80-CF987C68A44E",
    "client": {
     "id": 44,
     "name": "44",
-    "number": null
+    "number": "44"
    }
   },
   {
