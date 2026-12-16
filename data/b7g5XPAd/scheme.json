@@ -166,9 +166,9 @@
    "height": 1,
    "border_radius": 8,
    "client": {
-    "id": 34,
-    "name": "34",
-    "number": null
+    "id": 44,
+    "name": "44",
+    "number": "44"
    }
   },
   {
@@ -336,11 +336,7 @@
    "height": 1,
    "border_radius": 8,
    "uuid": "F13C0C67-51AF-4A56-BE80-CF987C68A44E",
-   "client": {
-    "id": 44,
-    "name": "44",
-    "number": "44"
-   }
+   "client": []
   },
   {
    "UUID": "7BEA3D00-5600-3D0F-EA7B-00560F3DEA7B",
@@ -2578,9 +2574,9 @@
    "height": 1,
    "border_radius": 8,
    "client": {
-    "id": 34,
-    "name": "34",
-    "number": null
+    "id": 44,
+    "name": "44",
+    "number": "44"
    }
   },
   {
@@ -2748,11 +2744,7 @@
    "height": 1,
    "border_radius": 8,
    "uuid": "F13C0C67-51AF-4A56-BE80-CF987C68A44E",
-   "client": {
-    "id": 44,
-    "name": "44",
-    "number": "44"
-   }
+   "client": []
   },
   {
    "UUID": "7BEA3D00-5600-3D0F-EA7B-00560F3DEA7B",
