@@ -885,22 +885,6 @@
    }
   },
   {
-   "UUID": "E6DAB725-DD3A-8949-DA35-372EB53CE264",
-   "text": "PC6",
-   "display": "tablet",
-   "scheme_type": "seat",
-   "y": 11.375,
-   "x": 11.625,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8,
-   "client": {
-    "id": 58,
-    "name": "PC61",
-    "number": null
-   }
-  },
-  {
    "display": "tablet",
    "scheme_type": "settings_config",
    "relative_max_width": 18.18,
@@ -2394,22 +2378,6 @@
     "id": 57,
     "name": "PC50",
     "number": "50"
-   }
-  },
-  {
-   "UUID": "E6DAB725-DD3A-8949-DA35-372EB53CE264",
-   "text": "PC6",
-   "display": "mobile",
-   "scheme_type": "seat",
-   "y": 11.375,
-   "x": 11.625,
-   "width": 1,
-   "height": 1,
-   "border_radius": 8,
-   "client": {
-    "id": 58,
-    "name": "PC61",
-    "number": null
    }
   },
   {

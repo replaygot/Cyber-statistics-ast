@@ -2248,6 +2248,33 @@
    "border_radius": 8
   },
   {
+   "display": "tablet",
+   "scheme_type": "block",
+   "y": 13.75,
+   "x": 9.5,
+   "width": 1.125,
+   "height": 0.75,
+   "border_radius": 8
+  },
+  {
+   "display": "tablet",
+   "scheme_type": "block",
+   "y": 13.625,
+   "x": 10.375,
+   "width": 0.375,
+   "height": 0.875,
+   "border_radius": 8
+  },
+  {
+   "display": "tablet",
+   "scheme_type": "block",
+   "y": 13.625,
+   "x": 9.375,
+   "width": 0.375,
+   "height": 0.875,
+   "border_radius": 8
+  },
+  {
    "UUID": "E78B3A00-5600-3A0F-8BE7-00560F3A8BE7",
    "text": "9",
    "color": "#ff0000",
@@ -4492,6 +4519,33 @@
    "x": 10.625,
    "width": 0.5,
    "height": 0.375,
+   "border_radius": 8
+  },
+  {
+   "display": "mobile",
+   "scheme_type": "block",
+   "y": 13.75,
+   "x": 9.5,
+   "width": 1.125,
+   "height": 0.75,
+   "border_radius": 8
+  },
+  {
+   "display": "mobile",
+   "scheme_type": "block",
+   "y": 13.625,
+   "x": 10.375,
+   "width": 0.375,
+   "height": 0.875,
+   "border_radius": 8
+  },
+  {
+   "display": "mobile",
+   "scheme_type": "block",
+   "y": 13.625,
+   "x": 9.375,
+   "width": 0.375,
+   "height": 0.875,
    "border_radius": 8
   }
  ]
