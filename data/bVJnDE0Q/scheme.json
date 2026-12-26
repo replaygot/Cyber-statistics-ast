@@ -197,6 +197,7 @@
    "unselected_text_color": "#000000",
    "busy_color": "#8c8c8c",
    "busy_text_color": "#000000",
+   "uuid": "96AF2969-20D2-F627-4C92-93E7EACDB1C5",
    "client": {
     "id": 17,
     "name": "PC17",
@@ -428,6 +429,7 @@
    "unselected_text_color": "#000000",
    "busy_color": "#8c8c8c",
    "busy_text_color": "#000000",
+   "uuid": "4844371B-026A-B02B-DFEF-3E5F29B39F64",
    "client": {
     "id": 26,
     "name": "PC26",
@@ -1755,6 +1757,7 @@
    "unselected_text_color": "#000000",
    "busy_color": "#8c8c8c",
    "busy_text_color": "#000000",
+   "uuid": "96AF2969-20D2-F627-4C92-93E7EACDB1C5",
    "client": {
     "id": 17,
     "name": "PC17",
@@ -1986,6 +1989,7 @@
    "unselected_text_color": "#000000",
    "busy_color": "#8c8c8c",
    "busy_text_color": "#000000",
+   "uuid": "4844371B-026A-B02B-DFEF-3E5F29B39F64",
    "client": {
     "id": 26,
     "name": "PC26",
