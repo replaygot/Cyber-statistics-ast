@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "UUID": "05F9EB62-B365-53A6-1C0B-285D1D1B74BD",
+   "UUID": "3A997D3B-9585-23D7-60AA-48280B254306",
    "text": "1",
    "color": "#ff1b1b",
    "display": "tablet",
@@ -11,6 +11,7 @@
    "width": 1,
    "height": 1,
    "border_radius": 8,
+   "uuid": "3A997D3B-9585-23D7-60AA-48280B254306",
    "client": {
     "id": 8,
     "name": "PC01",
@@ -32,6 +33,7 @@
    "unselected_text_color": "#000000",
    "busy_color": "#8c8c8c",
    "busy_text_color": "#000000",
+   "uuid": "B5E51B0B-7A84-F5CC-CD3F-13FF366142EB",
    "client": {
     "id": 9,
     "name": "PC02",
@@ -1561,7 +1563,7 @@
    "font_size": 15
   },
   {
-   "UUID": "05F9EB62-B365-53A6-1C0B-285D1D1B74BD",
+   "UUID": "3A997D3B-9585-23D7-60AA-48280B254306",
    "text": "1",
    "color": "#ff1b1b",
    "display": "mobile",
@@ -1571,6 +1573,7 @@
    "width": 1,
    "height": 1,
    "border_radius": 8,
+   "uuid": "3A997D3B-9585-23D7-60AA-48280B254306",
    "client": {
     "id": 8,
     "name": "PC01",
@@ -1592,6 +1595,7 @@
    "unselected_text_color": "#000000",
    "busy_color": "#8c8c8c",
    "busy_text_color": "#000000",
+   "uuid": "B5E51B0B-7A84-F5CC-CD3F-13FF366142EB",
    "client": {
     "id": 9,
     "name": "PC02",
