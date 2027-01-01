@@ -946,6 +946,7 @@
   {
    "UUID": "2F15E6A7-C3AA-514A-AF40-B8F10F7018D8",
    "text": "3",
+   "color": "#313eff",
    "display": "tablet",
    "scheme_type": "seat",
    "y": 19.125,
@@ -954,7 +955,6 @@
    "height": 1,
    "border_radius": 8,
    "uuid": "2F15E6A7-C3AA-514A-AF40-B8F10F7018D8",
-   "color": "#313eff",
    "client": {
     "id": 82,
     "name": "03",
@@ -2847,6 +2847,7 @@
   {
    "UUID": "2F15E6A7-C3AA-514A-AF40-B8F10F7018D8",
    "text": "3",
+   "color": "#313eff",
    "display": "mobile",
    "scheme_type": "seat",
    "y": 19.125,
@@ -2855,7 +2856,6 @@
    "height": 1,
    "border_radius": 8,
    "uuid": "2F15E6A7-C3AA-514A-AF40-B8F10F7018D8",
-   "color": "#313eff",
    "client": {
     "id": 82,
     "name": "03",
